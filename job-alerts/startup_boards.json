@@ -4360,6 +4360,14 @@
    "team_size": 25,
    "website": "https://www.mach9.ai/"
   },
+  "madethis": {
+   "checked": "2026-11-28",
+   "name": "MadeThis",
+   "source": "yc",
+   "status": "none",
+   "team_size": 6,
+   "website": "https://madethis.com"
+  },
   "magic": {
    "checked": "2026-09-25",
    "name": "Magic",
@@ -8199,7 +8207,7 @@
    "website": "https://www.venu3d.com"
   },
   "vera-health": {
-   "checked": "2026-09-28",
+   "checked": "2026-11-28",
    "name": "Vera Health",
    "platform": "ashby",
    "slug": "verahealth",
@@ -8693,5 +8701,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-11-27"
+ "last_build": "2026-11-28"
 }
