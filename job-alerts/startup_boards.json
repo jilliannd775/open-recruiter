@@ -830,6 +830,14 @@
    "team_size": 8,
    "website": "https://becomeautonomous.com/"
   },
+  "autoresearch-inc": {
+   "checked": "2026-11-30",
+   "name": "Autoresearch, Inc.",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://autoresearch.inc"
+  },
   "autosana": {
    "checked": "2026-11-10",
    "name": "Autosana",
@@ -1857,6 +1865,16 @@
    "status": "found",
    "team_size": 65,
    "website": "https://www.confidotech.com"
+  },
+  "contextdev": {
+   "checked": "2026-11-30",
+   "name": "Context.dev",
+   "platform": "gem",
+   "slug": "contextdev",
+   "source": "yc",
+   "status": "found",
+   "team_size": 6,
+   "website": "https://context.dev"
   },
   "contrario": {
    "checked": "2026-09-25",
@@ -4643,6 +4661,14 @@
    "status": "none",
    "team_size": 40,
    "website": "https://www.middleware.io"
+  },
+  "million": {
+   "checked": "2026-11-30",
+   "name": "Million",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://million.dev"
   },
   "mindfort": {
    "checked": "2026-09-25",
@@ -8488,6 +8514,14 @@
    "team_size": 600,
    "website": "https://webflow.com"
   },
+  "wedge": {
+   "checked": "2026-11-30",
+   "name": "Wedge",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://www.wedge.health"
+  },
   "weekend-fmr-volley": {
    "checked": "2026-09-25",
    "name": "Weekend (fmr. Volley)",
@@ -8701,5 +8735,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-11-29"
+ "last_build": "2026-11-30"
 }
