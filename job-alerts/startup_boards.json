@@ -3666,6 +3666,16 @@
    "team_size": 150,
    "website": "https://inevent.com"
   },
+  "infinite": {
+   "checked": "2026-12-03",
+   "name": "Infinite",
+   "platform": "ashby",
+   "slug": "infinite",
+   "source": "yc",
+   "status": "found",
+   "team_size": 8,
+   "website": "https://infinite.net"
+  },
   "infisical": {
    "checked": "2026-11-25",
    "name": "Infisical",
@@ -5198,6 +5208,14 @@
    "team_size": 15,
    "website": "http://www.omnistrate.com"
   },
+  "oncactus": {
+   "checked": "2026-12-03",
+   "name": "Cactus",
+   "source": "yc",
+   "status": "none",
+   "team_size": 10,
+   "website": "https://oncactus.com"
+  },
   "ondeck-ai": {
    "checked": "2026-09-25",
    "name": "OnDeck AI",
@@ -6407,6 +6425,14 @@
    "status": "none",
    "team_size": 16,
    "website": "https://www.revyl.com"
+  },
+  "rhem-labs": {
+   "checked": "2026-12-03",
+   "name": "Rhem Labs",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://rhem.ai"
   },
   "ridecell": {
    "checked": "2026-09-25",
@@ -7766,6 +7792,16 @@
    "team_size": 25,
    "website": "http://tilt.io"
   },
+  "tinfoil": {
+   "checked": "2026-12-03",
+   "name": "Tinfoil",
+   "platform": "greenhouse",
+   "slug": "tinfoil",
+   "source": "yc",
+   "status": "found",
+   "team_size": 5,
+   "website": "https://tinfoil.sh"
+  },
   "tint": {
    "checked": "2026-11-25",
    "name": "Tint",
@@ -8735,5 +8771,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-02"
+ "last_build": "2026-12-03"
 }
