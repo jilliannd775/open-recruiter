@@ -334,6 +334,16 @@
    "team_size": 150,
    "website": "https://ambient.ai"
   },
+  "ambral": {
+   "checked": "2026-12-04",
+   "name": "Ambral",
+   "platform": "ashby",
+   "slug": "ambral",
+   "source": "yc",
+   "status": "found",
+   "team_size": 5,
+   "website": "https://www.ambral.com/"
+  },
   "anara": {
    "checked": "2026-09-25",
    "name": "Anara",
@@ -1933,6 +1943,16 @@
    "status": "none",
    "team_size": 10,
    "website": "https://coris.ai/"
+  },
+  "cosmic-robotics": {
+   "checked": "2026-12-04",
+   "name": "Cosmic Robotics",
+   "platform": "ashby",
+   "slug": "cosmic-robotics",
+   "source": "yc",
+   "status": "found",
+   "team_size": 8,
+   "website": "https://www.cosmicrobotics.com/"
   },
   "cotera": {
    "checked": "2026-09-25",
@@ -4378,6 +4398,14 @@
    "team_size": 6,
    "website": "http://HelloLunaJoy.com"
   },
+  "luthor": {
+   "checked": "2026-12-04",
+   "name": "Luthor",
+   "source": "yc",
+   "status": "none",
+   "team_size": 6,
+   "website": "https://luthor.ai"
+  },
   "mach9": {
    "checked": "2026-11-25",
    "name": "Mach9",
@@ -4714,6 +4742,14 @@
    "team_size": 75,
    "website": "https://mintlify.com"
   },
+  "miracle": {
+   "checked": "2026-12-04",
+   "name": "Miracle",
+   "source": "yc",
+   "status": "none",
+   "team_size": 7,
+   "website": "http://www.miracleml.com"
+  },
   "mixrank": {
    "checked": "2026-09-25",
    "name": "MixRank",
@@ -4721,6 +4757,14 @@
    "status": "none",
    "team_size": 31,
    "website": "https://mixrank.com"
+  },
+  "mobius-materials": {
+   "checked": "2026-12-04",
+   "name": "Mobius Materials",
+   "source": "yc",
+   "status": "none",
+   "team_size": 6,
+   "website": "https://www.mobiusmaterials.com"
   },
   "mochi": {
    "checked": "2026-10-20",
@@ -8771,5 +8815,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-03"
+ "last_build": "2026-12-04"
 }
