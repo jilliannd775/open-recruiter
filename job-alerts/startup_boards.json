@@ -1130,6 +1130,14 @@
    "team_size": 10,
    "website": "https://getbluejay.ai/"
   },
+  "bluumbio": {
+   "checked": "2026-12-05",
+   "name": "BLUUMBIO",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "http://www.bluumbio.com"
+  },
   "boldvoice": {
    "checked": "2026-09-25",
    "name": "BoldVoice",
@@ -6596,6 +6604,16 @@
    "team_size": 5,
    "website": "https://www.runanywhere.ai/"
   },
+  "runharbor": {
+   "checked": "2026-12-05",
+   "name": "Harbor",
+   "platform": "ashby",
+   "slug": "harbor",
+   "source": "yc",
+   "status": "found",
+   "team_size": 5,
+   "website": "https://runharbor.com/"
+  },
   "runtime": {
    "checked": "2026-09-25",
    "name": "Runtime",
@@ -8815,5 +8833,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-04"
+ "last_build": "2026-12-05"
 }
