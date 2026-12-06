@@ -4274,6 +4274,16 @@
    "team_size": 8,
    "website": "https://lighthouz.ai/"
   },
+  "limrun": {
+   "checked": "2026-12-06",
+   "name": "Limrun",
+   "platform": "greenhouse",
+   "slug": "limrun",
+   "source": "yc",
+   "status": "found",
+   "team_size": 8,
+   "website": "https://lim.run"
+  },
   "lineleap": {
    "checked": "2026-09-25",
    "name": "LineLeap",
@@ -4467,7 +4477,7 @@
    "website": "https://maintouch.com/?utm_source=bookface&utm_medium=social&utm_campaign=profile"
   },
   "malama-health": {
-   "checked": "2026-10-06",
+   "checked": "2026-12-06",
    "name": "Malama Health",
    "platform": "workable",
    "slug": "malama-health",
@@ -5861,7 +5871,7 @@
    "website": "https://www.poshenergy.com"
   },
   "postera": {
-   "checked": "2026-10-06",
+   "checked": "2026-12-06",
    "name": "PostEra",
    "platform": "lever",
    "slug": "postera",
@@ -6841,7 +6851,7 @@
    "website": "https://serveaiglobal.com/"
   },
   "sf-tensor": {
-   "checked": "2026-10-06",
+   "checked": "2026-12-06",
    "name": "SF Tensor",
    "platform": "ashby",
    "slug": "sf-tensor",
@@ -8833,5 +8843,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-05"
+ "last_build": "2026-12-06"
 }
