@@ -4135,7 +4135,7 @@
    "website": "https://www.lanesurf.com/"
   },
   "lapel": {
-   "checked": "2026-10-07",
+   "checked": "2026-12-07",
    "name": "Lapel",
    "platform": "ashby",
    "slug": "lapel",
@@ -6173,6 +6173,14 @@
    "status": "found",
    "team_size": 120,
    "website": "https://goradar.com"
+  },
+  "radical": {
+   "checked": "2026-12-07",
+   "name": "Radical",
+   "source": "yc",
+   "status": "none",
+   "team_size": 6,
+   "website": "https://www.radicalaero.com/"
   },
   "raindrop": {
    "checked": "2026-11-25",
@@ -8843,5 +8851,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-06"
+ "last_build": "2026-12-07"
 }
