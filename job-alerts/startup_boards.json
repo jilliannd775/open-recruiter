@@ -1558,6 +1558,14 @@
    "team_size": 24,
    "website": "https://givechariot.com/"
   },
+  "chasi": {
+   "checked": "2026-12-08",
+   "name": "Chasi",
+   "source": "yc",
+   "status": "none",
+   "team_size": 9,
+   "website": "https://chasi.ai/"
+  },
   "checkr": {
    "checked": "2026-11-25",
    "name": "Checkr",
@@ -1985,6 +1993,14 @@
    "status": "none",
    "team_size": 10,
    "website": "https://coval.dev"
+  },
+  "coverage-cat": {
+   "checked": "2026-12-08",
+   "name": "Coverage Cat",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://www.coveragecat.com/"
   },
   "cozmo-ai": {
    "checked": "2026-09-25",
@@ -4016,6 +4032,16 @@
    "team_size": 40,
    "website": "https://kivohealth.com"
   },
+  "knowtex": {
+   "checked": "2026-12-08",
+   "name": "Knowtex",
+   "platform": "ashby",
+   "slug": "knowtex",
+   "source": "yc",
+   "status": "found",
+   "team_size": 35,
+   "website": "http://www.knowtex.ai/"
+  },
   "kobalt-labs": {
    "checked": "2026-09-25",
    "name": "Kobalt Labs",
@@ -5261,6 +5287,14 @@
    "status": "none",
    "team_size": 10,
    "website": "https://olympianmotors.com/"
+  },
+  "olympus-auto": {
+   "checked": "2026-12-08",
+   "name": "Olympus Auto",
+   "source": "yc",
+   "status": "none",
+   "team_size": 10,
+   "website": "https://olympus.auto"
   },
   "omnistrate": {
    "checked": "2026-09-25",
@@ -6755,6 +6789,14 @@
    "status": "none",
    "team_size": 7,
    "website": "https://saphira.ai"
+  },
+  "sauna": {
+   "checked": "2026-12-08",
+   "name": "Sauna",
+   "source": "yc",
+   "status": "none",
+   "team_size": 20,
+   "website": "https://www.sauna.ai/"
   },
   "sava-trust-company": {
    "checked": "2026-10-21",
@@ -8545,7 +8587,7 @@
    "website": "http://vouch.us"
   },
   "voyager": {
-   "checked": "2026-10-08",
+   "checked": "2026-12-08",
    "name": "Voyager",
    "platform": "gem",
    "slug": "voyager",
@@ -8851,5 +8893,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-07"
+ "last_build": "2026-12-08"
 }
