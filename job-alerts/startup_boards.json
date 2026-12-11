@@ -1,5 +1,13 @@
 {
  "companies": {
+  "10x-dental": {
+   "checked": "2026-12-10",
+   "name": "10x Dental",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://www.10xdental.com/"
+  },
   "10x-science": {
    "checked": "2026-09-25",
    "name": "10x Science",
@@ -4926,6 +4934,14 @@
    "team_size": 65,
    "website": "https://www.usemotion.com/"
   },
+  "multifactor": {
+   "checked": "2026-12-10",
+   "name": "Multifactor",
+   "source": "yc",
+   "status": "none",
+   "team_size": 6,
+   "website": "https://multifactor.com"
+  },
   "multiply-labs": {
    "checked": "2026-11-25",
    "name": "Multiply Labs",
@@ -8234,6 +8250,16 @@
    "team_size": 6,
    "website": "https://untetherlabs.com"
   },
+  "unusual": {
+   "checked": "2026-12-10",
+   "name": "Unusual",
+   "platform": "lever",
+   "slug": "unusual",
+   "source": "yc",
+   "status": "found",
+   "team_size": 6,
+   "website": "https://unusual.ai"
+  },
   "upcodes": {
    "checked": "2026-11-25",
    "name": "UpCodes",
@@ -8893,5 +8919,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-09"
+ "last_build": "2026-12-10"
 }
