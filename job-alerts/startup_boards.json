@@ -1900,6 +1900,16 @@
    "team_size": 65,
    "website": "https://www.confidotech.com"
   },
+  "constellation-space": {
+   "checked": "2026-12-12",
+   "name": "Constellation Space",
+   "platform": "ashby",
+   "slug": "constellationspace",
+   "source": "yc",
+   "status": "found",
+   "team_size": 6,
+   "website": "https://constellation.space/"
+  },
   "contextdev": {
    "checked": "2026-11-30",
    "name": "Context.dev",
@@ -2115,6 +2125,14 @@
    "status": "none",
    "team_size": 10,
    "website": "https://www.dartai.com"
+  },
+  "darwin-robotics": {
+   "checked": "2026-12-12",
+   "name": "Darwin Robotics",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://darwinrobotics.ai"
   },
   "data-driven-bioscience": {
    "checked": "2026-09-25",
@@ -2711,6 +2729,16 @@
    "status": "none",
    "team_size": 7,
    "website": "https://www.finosu.com"
+  },
+  "firecrawl": {
+   "checked": "2026-12-12",
+   "name": "Firecrawl",
+   "platform": "ashby",
+   "slug": "firecrawl",
+   "source": "yc",
+   "status": "found",
+   "team_size": 46,
+   "website": "https://www.firecrawl.dev"
   },
   "first": {
    "checked": "2026-09-25",
@@ -6588,6 +6616,14 @@
    "team_size": 5,
    "website": "https://rivet.dev"
   },
+  "rmfg": {
+   "checked": "2026-12-12",
+   "name": "RMFG",
+   "source": "yc",
+   "status": "none",
+   "team_size": 25,
+   "website": "https://www.rmfg.com"
+  },
   "roboflow": {
    "checked": "2026-11-25",
    "name": "Roboflow",
@@ -7683,6 +7719,16 @@
    "status": "none",
    "team_size": 40,
    "website": "https://taiv.tv"
+  },
+  "taktile": {
+   "checked": "2026-12-12",
+   "name": "Taktile",
+   "platform": "ashby",
+   "slug": "taktile",
+   "source": "yc",
+   "status": "found",
+   "team_size": 150,
+   "website": "http://www.taktile.com"
   },
   "talentpluto": {
    "checked": "2026-10-13",
@@ -8919,5 +8965,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-11"
+ "last_build": "2026-12-12"
 }
