@@ -7731,7 +7731,7 @@
    "website": "http://www.taktile.com"
   },
   "talentpluto": {
-   "checked": "2026-10-13",
+   "checked": "2026-12-13",
    "name": "Pluto",
    "platform": "workable",
    "slug": "talentpluto",
@@ -8965,5 +8965,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-12"
+ "last_build": "2026-12-13"
 }
