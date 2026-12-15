@@ -6684,6 +6684,16 @@
    "team_size": 32,
    "website": "https://rove.com"
   },
+  "rovi-health": {
+   "checked": "2026-12-15",
+   "name": "Rovi Health",
+   "platform": "gem",
+   "slug": "rovihealth",
+   "source": "yc",
+   "status": "found",
+   "team_size": 10,
+   "website": "https://www.rovi.health"
+  },
   "rubbrband": {
    "checked": "2026-09-25",
    "name": "Rubbrband",
@@ -8454,6 +8464,14 @@
    "team_size": 10,
    "website": "https://vendra.io/"
   },
+  "ventura": {
+   "checked": "2026-12-15",
+   "name": "Ventura",
+   "source": "yc",
+   "status": "none",
+   "team_size": 7,
+   "website": "https://www.ventura.ai"
+  },
   "venu-ai": {
    "checked": "2026-09-25",
    "name": "Venu AI",
@@ -8965,5 +8983,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-13"
+ "last_build": "2026-12-15"
 }
