@@ -264,6 +264,14 @@
    "team_size": 55,
    "website": "https://albedo.com"
   },
+  "aldro": {
+   "checked": "2026-12-16",
+   "name": "Aldro",
+   "source": "yc",
+   "status": "none",
+   "team_size": 8,
+   "website": "https://www.aldro.com/"
+  },
   "aleph": {
    "checked": "2026-11-25",
    "name": "Aleph",
@@ -341,6 +349,16 @@
    "status": "none",
    "team_size": 150,
    "website": "https://ambient.ai"
+  },
+  "amboras": {
+   "checked": "2026-12-16",
+   "name": "Amboras",
+   "platform": "ashby",
+   "slug": "amboras",
+   "source": "yc",
+   "status": "found",
+   "team_size": 18,
+   "website": "https://amboras.com"
   },
   "ambral": {
    "checked": "2026-12-04",
@@ -4294,6 +4312,14 @@
    "team_size": 40,
    "website": "https://www.legalist.com"
   },
+  "legalos": {
+   "checked": "2026-12-16",
+   "name": "LegalOS",
+   "source": "yc",
+   "status": "none",
+   "team_size": 7,
+   "website": "https://www.legalos.ai"
+  },
   "legion-health": {
    "checked": "2026-11-25",
    "name": "Legion Health",
@@ -5195,6 +5221,16 @@
    "status": "found",
    "team_size": 100,
    "website": "http://www.novacredit.com/"
+  },
+  "novelcare": {
+   "checked": "2026-12-16",
+   "name": "Novelcare",
+   "platform": "gem",
+   "slug": "novelcare",
+   "source": "yc",
+   "status": "found",
+   "team_size": 5,
+   "website": "https://www.novelcare.com"
   },
   "novig": {
    "checked": "2026-11-25",
@@ -7580,6 +7616,16 @@
    "team_size": 11,
    "website": "https://www.getstructured.ai/"
   },
+  "substrate": {
+   "checked": "2026-12-16",
+   "name": "Substrate",
+   "platform": "ashby",
+   "slug": "substrate",
+   "source": "yc",
+   "status": "found",
+   "team_size": 12,
+   "website": "https://www.substrate.cc/"
+  },
   "suger": {
    "checked": "2026-11-25",
    "name": "Suger",
@@ -7661,6 +7707,14 @@
   "swif-ai": {
    "checked": "2026-09-25",
    "name": "Swif.ai",
+   "source": "yc",
+   "status": "none",
+   "team_size": 20,
+   "website": "https://www.swif.ai"
+  },
+  "swifai-uem": {
+   "checked": "2026-12-16",
+   "name": "Swif.ai UEM",
    "source": "yc",
    "status": "none",
    "team_size": 20,
@@ -8983,5 +9037,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-15"
+ "last_build": "2026-12-16"
 }
