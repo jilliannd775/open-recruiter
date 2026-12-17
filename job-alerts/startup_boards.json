@@ -6012,6 +6012,14 @@
    "team_size": 6,
    "website": "https://www.powderfi.com/"
   },
+  "prana-health": {
+   "checked": "2026-12-17",
+   "name": "Prana",
+   "source": "yc",
+   "status": "none",
+   "team_size": 7,
+   "website": "https://pranadoc.com"
+  },
   "prelim": {
    "checked": "2026-11-25",
    "name": "Prelim",
@@ -7660,6 +7668,14 @@
    "team_size": 10,
    "website": "https://supertokens.com"
   },
+  "superunit": {
+   "checked": "2026-12-17",
+   "name": "Superunit",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "http://superunit.com"
+  },
   "surface-labs": {
    "checked": "2026-09-25",
    "name": "Surface Labs",
@@ -9037,5 +9053,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-16"
+ "last_build": "2026-12-17"
 }
