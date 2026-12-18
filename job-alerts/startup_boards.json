@@ -502,6 +502,14 @@
    "team_size": 800,
    "website": "https://www.apollo.io/"
   },
+  "applied-electrodynamics-inc": {
+   "checked": "2026-12-18",
+   "name": "Applied Electrodynamics, Inc.",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://www.ae-dyn.com/"
+  },
   "apprentice-health": {
    "checked": "2026-09-25",
    "name": "Apprentice Health",
@@ -3170,6 +3178,14 @@
    "team_size": 130,
    "website": "http://go.givecampus.com"
   },
+  "glen": {
+   "checked": "2026-12-18",
+   "name": "Glen",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://www.tryglen.com/"
+  },
   "glimpse-2": {
    "checked": "2026-11-25",
    "name": "Glimpse",
@@ -5444,6 +5460,14 @@
    "team_size": 5,
    "website": "https://ooakdata.com/"
   },
+  "open": {
+   "checked": "2026-12-18",
+   "name": "Open",
+   "source": "yc",
+   "status": "none",
+   "team_size": 22,
+   "website": "https://open.cx"
+  },
   "openmart": {
    "checked": "2026-09-25",
    "name": "Openmart",
@@ -7196,6 +7220,14 @@
    "team_size": 63,
    "website": "https://www.siphoxhealth.com"
   },
+  "sira": {
+   "checked": "2026-12-18",
+   "name": "Sira",
+   "source": "yc",
+   "status": "none",
+   "team_size": 6,
+   "website": "https://sira.team"
+  },
   "sixtyfour": {
    "checked": "2026-09-25",
    "name": "Sixtyfour",
@@ -7443,6 +7475,14 @@
    "status": "none",
    "team_size": 9,
    "website": "https://spotdx.com"
+  },
+  "sprites": {
+   "checked": "2026-12-18",
+   "name": "Sprites",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://sprites.ai/"
   },
   "spruceid": {
    "checked": "2026-11-25",
@@ -8864,6 +8904,14 @@
    "team_size": 6,
    "website": "https://westgatesupply.com/"
   },
+  "whalesync": {
+   "checked": "2026-12-18",
+   "name": "Whalesync",
+   "source": "yc",
+   "status": "none",
+   "team_size": 5,
+   "website": "https://www.whalesync.com/?utm_source=ycombinator&utm_medium=directory&utm_campaign=listing&utm_content=website"
+  },
   "whatnot": {
    "checked": "2026-09-25",
    "name": "Whatnot",
@@ -9053,5 +9101,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-17"
+ "last_build": "2026-12-18"
 }
