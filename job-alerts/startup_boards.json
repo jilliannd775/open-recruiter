@@ -4470,6 +4470,14 @@
    "team_size": 20,
    "website": "https://www.loopfour.com"
   },
+  "loops": {
+   "checked": "2026-12-19",
+   "name": "Loops",
+   "source": "yc",
+   "status": "none",
+   "team_size": 10,
+   "website": "https://loops.so"
+  },
   "luca-iq": {
    "checked": "2026-09-25",
    "name": "Luca IQ",
@@ -6518,6 +6526,16 @@
    "team_size": 170,
    "website": "https://www.remihq.com"
   },
+  "render": {
+   "checked": "2026-12-19",
+   "name": "Render",
+   "platform": "ashby",
+   "slug": "render",
+   "source": "yc",
+   "status": "found",
+   "team_size": 5,
+   "website": "https://tryrender.ai/"
+  },
   "renthop": {
    "checked": "2026-09-25",
    "name": "RentHop",
@@ -7047,6 +7065,14 @@
    "status": "none",
    "team_size": 7,
    "website": "https://shapescale.com"
+  },
+  "shapescale": {
+   "checked": "2026-12-19",
+   "name": "ShapeScale",
+   "source": "yc",
+   "status": "none",
+   "team_size": 7,
+   "website": "https://business.shapescale.com"
   },
   "shasta-health": {
    "checked": "2026-09-25",
@@ -9101,5 +9127,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-18"
+ "last_build": "2026-12-19"
 }
