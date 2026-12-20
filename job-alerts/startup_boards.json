@@ -3497,7 +3497,7 @@
    "website": "https://usehaystack.io/"
   },
   "hazel-2": {
-   "checked": "2026-10-20",
+   "checked": "2026-12-20",
    "name": "Hazel",
    "platform": "greenhouse",
    "slug": "hazel",
@@ -9127,5 +9127,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-19"
+ "last_build": "2026-12-20"
 }
