@@ -2293,7 +2293,7 @@
    "website": "https://www.dili.com"
   },
   "diligencesquared-inc": {
-   "checked": "2026-10-21",
+   "checked": "2026-12-21",
    "name": "DiligenceSquared",
    "platform": "ashby",
    "slug": "diligencesquared",
@@ -3313,7 +3313,7 @@
    "website": "https://www.greenboard.com"
   },
   "greptile": {
-   "checked": "2026-10-21",
+   "checked": "2026-12-21",
    "name": "Greptile",
    "platform": "ashby",
    "slug": "greptile",
@@ -8973,7 +8973,7 @@
    "website": "https://www.womenwhocode.com/"
   },
   "wonderly": {
-   "checked": "2026-10-21",
+   "checked": "2026-12-21",
    "name": "Wonderly",
    "platform": "ashby",
    "slug": "wonderly",
@@ -9127,5 +9127,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-20"
+ "last_build": "2026-12-21"
 }
