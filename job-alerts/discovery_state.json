@@ -1,41 +1,5 @@
 {
- "articles": {
-  "https://news.crunchbase.com/ai/legal-tech-chariot-raise-stop-hidden-fees-subscriptions-hang/": "2026-10-19",
-  "https://news.crunchbase.com/cybersecurity/q3-2026-large-venture-investments-ai-defense-startups/": "2026-10-19",
-  "https://news.crunchbase.com/venture/biggest-funding-rounds-investors-scaled-back-ai-biotech-modal/": "2026-10-19",
-  "https://news.crunchbase.com/venture/fde-bubble-enterprise-agentic-ai-gurtu-airrived/": "2026-10-19",
-  "https://news.crunchbase.com/venture/founder-raises-5m-next-act-ai-marketing-startup-marklo-herrin/": "2026-10-19",
-  "https://news.crunchbase.com/venture/q3-2026-asia-startup-funding-near-record-ai/": "2026-10-19",
-  "https://news.crunchbase.com/venture/q3-2026-latam-startup-funding-jumps-ai-fintech-mexico/": "2026-10-19",
-  "https://payloadspace.com/anna-shaposhnik-orbes/": "2026-10-19",
-  "https://payloadspace.com/exclusive-eradrive-lands-13m-dod-award-for-autonomy-module/": "2026-10-19",
-  "https://payloadspace.com/exclusive-in-orbit-aerospace-pivots-from-re-entry-vehicles-to-spacecraft-autonomy/": "2026-10-19",
-  "https://payloadspace.com/how-space-companies-can-prepare-for-a-potential-launch-gap/": "2026-10-19",
-  "https://payloadspace.com/seraphim-space-investment-trust-doubled-its-value-in-2026/": "2026-10-19",
-  "https://payloadspace.com/uksa-taps-clearspace-for-countrys-first-debris-removal-mission/": "2026-10-19",
-  "https://payloadspace.com/velos-election-day-tracker-for-space/": "2026-10-19",
-  "https://payloadspace.com/warpware-closes-pre-seed-to-bring-agentic-tools-to-flight-software/": "2026-10-19",
-  "https://techcrunch.com/2026/10/13/the-final-disrupt-stage-lineup-three-days-of-conversations-you-wont-hear-anywhere-outside-of-techcrunch-disrupt-2026/": "2026-10-19",
-  "https://techcrunch.com/2026/10/15/last-chance-to-save-up-to-200-on-techcrunch-founder-summit-early-booking-ends-oct-16/": "2026-10-19",
-  "https://techcrunch.com/2026/10/19/ai-assistant-startup-town-nabs-unicorn-valuation-four-months-after-launch/": "2026-10-19",
-  "https://techcrunch.com/2026/10/19/tenstorrent-hits-6-2b-valuation-to-scale-open-weight-ai-chips/": "2026-10-19",
-  "https://thequantuminsider.com/2026/10/19/chinas-tuoyuan-targets-neutral-atom-quantum-computing/": "2026-10-19",
-  "https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios/": "2026-10-19",
-  "https://thequantuminsider.com/2026/10/19/ukri-backs-uk-quantum-businesses-with-share-of-50-million/": "2026-10-19",
-  "https://www.ctvc.co/q3-roundup-ft-mega-deals-nuclear-listings-and-more-317/": "2026-10-19",
-  "https://www.ctvc.co/who-builds-europes-biggest-climate-companies-318/": "2026-10-19",
-  "https://www.geekwire.com/2026/a-two-person-seattle-startup-lands-1m-to-reinvent-energy-hungry-chips-suitable-for-space/": "2026-10-19",
-  "https://www.geekwire.com/2026/amazons-new-bee-ai-devices-have-a-bystander-problem-says-former-aws-security-engineer/": "2026-10-19",
-  "https://www.geekwire.com/2026/apple-challenges-amazons-echo-and-ring-with-its-new-smart-home-lineup/": "2026-10-19",
-  "https://www.geekwire.com/2026/booking-holdings-unveils-ai-travel-startup-vayo-based-in-seattle-with-a-planned-100m-investment/": "2026-10-19",
-  "https://www.geekwire.com/2026/leaked-list-shows-what-microsoft-amazon-and-other-tech-giants-are-giving-for-the-white-house-ballroom/": "2026-10-19",
-  "https://www.geekwire.com/2026/lime-tops-10-5m-seattle-rides-in-2026-rolling-past-last-years-e-bike-and-scooter-total-two-months-early/": "2026-10-19",
-  "https://www.geekwire.com/2026/microsofts-wild-ride-stock-hits-new-record-after-a-year-of-ups-and-downs/": "2026-10-19",
-  "https://www.geekwire.com/2026/prime-intellect-acquires-moondream-a-vision-ai-startup-founded-in-seattle-by-aws-vets/": "2026-10-19",
-  "https://www.geekwire.com/2026/tech-moves-brinc-drones-fred-hutch-acumatica-convera-add-to-c-suites-linkedin-director-departs/": "2026-10-19",
-  "https://www.geekwire.com/2026/uw-receives-12m-gift-from-taiwan-based-chip-company-led-by-alumnus-arthur-chiao/": "2026-10-19",
-  "https://www.geekwire.com/2026/what-is-fusion-helion-energy-harnesses-the-power-of-television-with-a-jeopardy-mention/": "2026-10-19"
- },
+ "articles": {},
  "companies": {
   "agency": {
    "date": "2026-09-28",
@@ -500,7 +464,7 @@
    "website": "https://www.weaverobotics.com"
   }
  },
- "last_run": "2026-12-15",
+ "last_run": "2026-12-21",
  "yc_seen": {
   "9-mothers-corporation": "2026-09-28",
   "agency": "2026-09-28",
