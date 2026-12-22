@@ -2640,6 +2640,14 @@
    "team_size": 6,
    "website": "https://www.evidence.dev"
   },
+  "exin-therapeutics": {
+   "checked": "2026-12-22",
+   "name": "Exin Therapeutics",
+   "source": "yc",
+   "status": "none",
+   "team_size": 9,
+   "website": "https://www.exintherapeutics.com/"
+  },
   "eze": {
    "checked": "2026-09-25",
    "name": "Eze",
@@ -9127,5 +9135,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-21"
+ "last_build": "2026-12-22"
 }
