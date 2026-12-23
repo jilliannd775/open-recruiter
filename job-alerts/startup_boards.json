@@ -579,7 +579,7 @@
    "website": "https://www.arpari.com"
   },
   "array-labs": {
-   "checked": "2026-10-23",
+   "checked": "2026-12-23",
    "name": "Array Labs",
    "platform": "greenhouse",
    "slug": "array",
@@ -1486,6 +1486,16 @@
    "team_size": 7,
    "website": "https://cascadespace.com"
   },
+  "casco": {
+   "checked": "2026-12-23",
+   "name": "Casco",
+   "platform": "ashby",
+   "slug": "casco",
+   "source": "yc",
+   "status": "found",
+   "team_size": 20,
+   "website": "https://casco.com"
+  },
   "casey": {
    "checked": "2026-10-22",
    "name": "Casey",
@@ -1665,7 +1675,7 @@
    "website": "https://www.claimhealth.com"
   },
   "claimsorted": {
-   "checked": "2026-10-23",
+   "checked": "2026-12-23",
    "name": "ClaimSorted",
    "platform": "ashby",
    "slug": "claimsorted",
@@ -9135,5 +9145,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-22"
+ "last_build": "2026-12-23"
 }
