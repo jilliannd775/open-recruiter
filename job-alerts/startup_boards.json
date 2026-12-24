@@ -370,6 +370,14 @@
    "team_size": 5,
    "website": "https://www.ambral.com/"
   },
+  "anakin": {
+   "checked": "2026-12-24",
+   "name": "Anakin",
+   "source": "yc",
+   "status": "none",
+   "team_size": 70,
+   "website": "https://anakin.io"
+  },
   "anara": {
    "checked": "2026-09-25",
    "name": "Anara",
@@ -4820,6 +4828,14 @@
    "team_size": 5,
    "website": "https://meticulate.ai/"
   },
+  "metorial": {
+   "checked": "2026-12-24",
+   "name": "Metorial",
+   "source": "yc",
+   "status": "none",
+   "team_size": 8,
+   "website": "https://metorial.com"
+  },
   "metriport": {
    "checked": "2026-11-25",
    "name": "Metriport",
@@ -5477,6 +5493,14 @@
    "status": "none",
    "team_size": 150,
    "website": "https://onesignal.com"
+  },
+  "onetext": {
+   "checked": "2026-12-24",
+   "name": "OneText",
+   "source": "yc",
+   "status": "none",
+   "team_size": 6,
+   "website": "https://onetext.com"
   },
   "ooak-data": {
    "checked": "2026-09-25",
@@ -9145,5 +9169,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-23"
+ "last_build": "2026-12-24"
 }
