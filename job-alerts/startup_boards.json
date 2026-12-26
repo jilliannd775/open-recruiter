@@ -9,7 +9,7 @@
    "website": "https://www.10xdental.com/"
   },
   "10x-science": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "10x Science",
    "source": "yc",
    "status": "none",
@@ -89,7 +89,7 @@
    "website": "https://activeloop.ai/"
   },
   "adentris": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Adentris",
    "source": "yc",
    "status": "none",
@@ -413,7 +413,7 @@
    "website": "http://www.andsonbiotech.com"
   },
   "andy-ai": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Andy AI",
    "source": "yc",
    "status": "none",
@@ -457,7 +457,7 @@
    "website": "https://anthrogen.com"
   },
   "antigen": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Antigen",
    "source": "yc",
    "status": "none",
@@ -653,12 +653,12 @@
    "website": "https://asendia.ai/"
   },
   "aseon-labs": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Aseon Labs",
    "source": "yc",
    "status": "none",
    "team_size": 5,
-   "website": "https://www.aseonlabs.com/"
+   "website": "https://aseon.com/"
   },
   "asha-health": {
    "checked": "2026-12-25",
@@ -731,11 +731,11 @@
    "website": "https://asteroid.ai"
   },
   "astraea": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Astraea",
    "source": "yc",
    "status": "none",
-   "team_size": 6,
+   "team_size": 5,
    "website": "https://tryastraea.com"
   },
   "astranis": {
@@ -821,7 +821,7 @@
    "website": "http://atomic.industries"
   },
   "atopile": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "atopile",
    "source": "yc",
    "status": "none",
@@ -829,7 +829,7 @@
    "website": "http://atopile.io"
   },
   "attack-capital": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Attack Capital",
    "source": "yc",
    "status": "none",
@@ -909,7 +909,7 @@
    "website": "https://www.avallon.ai/"
   },
   "avent": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Avent",
    "source": "yc",
    "status": "none",
@@ -1033,7 +1033,7 @@
    "website": "https://besimple.ai"
   },
   "betterbasket": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "BetterBasket",
    "source": "yc",
    "status": "none",
@@ -1281,11 +1281,11 @@
    "website": "https://www.broccoli.com/"
   },
   "browser-use": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Browser Use",
    "source": "yc",
    "status": "none",
-   "team_size": 7,
+   "team_size": 5,
    "website": "https://browser-use.com"
   },
   "bucket-robotics": {
@@ -1415,7 +1415,7 @@
    "website": "https://www.capitol.ai/"
   },
   "capix": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Capix",
    "source": "yc",
    "status": "none",
@@ -1459,7 +1459,7 @@
    "website": "https://careforce.ai/"
   },
   "cargo": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Cargo",
    "source": "yc",
    "status": "none",
@@ -1467,11 +1467,11 @@
    "website": "https://getcargo.io"
   },
   "carma": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Carma",
    "source": "yc",
    "status": "none",
-   "team_size": 15,
+   "team_size": 5,
    "website": "https://www.joincarma.com/"
   },
   "cartage": {
@@ -1553,7 +1553,7 @@
    "website": "https://www.cekura.ai/"
   },
   "celltype": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "CellType",
    "source": "yc",
    "status": "none",
@@ -2073,7 +2073,7 @@
    "website": "https://www.coveragecat.com/"
   },
   "cozmo-ai": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Cozmo AI",
    "source": "yc",
    "status": "none",
@@ -2425,7 +2425,7 @@
    "website": "https://dover.com"
   },
   "draft-the-record": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Draft The Record",
    "source": "yc",
    "status": "none",
@@ -2489,7 +2489,7 @@
    "website": "https://edgerun.com"
   },
   "educato": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Educato",
    "source": "yc",
    "status": "none",
@@ -3013,7 +3013,7 @@
    "website": "https://fortunahealth.com/"
   },
   "foundation-industries": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Foundation Industries",
    "source": "yc",
    "status": "none",
@@ -3117,7 +3117,7 @@
    "website": "https://www.gatherhq.com"
   },
   "gauge": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Gauge",
    "source": "yc",
    "status": "none",
@@ -3299,7 +3299,7 @@
    "website": "http://www.goodfin.com"
   },
   "gooseworks": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Gooseworks",
    "source": "yc",
    "status": "none",
@@ -3809,7 +3809,7 @@
    "website": "https://www.inbuild.ai/"
   },
   "indemni": {
-   "checked": "2026-09-26",
+   "checked": "2026-12-26",
    "name": "Indemni",
    "source": "yc",
    "status": "none",
@@ -3919,7 +3919,7 @@
    "website": "https://intelligence-factory.com"
   },
   "interfaze": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Interfaze",
    "source": "yc",
    "status": "none",
@@ -3995,7 +3995,7 @@
    "website": "https://janeen.care"
   },
   "jarmin": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Jarmin",
    "source": "yc",
    "status": "none",
@@ -4123,7 +4123,7 @@
    "website": "https://kingdomsuperculture.com"
   },
   "kinro": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Kinro",
    "source": "yc",
    "status": "none",
@@ -4395,7 +4395,7 @@
    "website": "https://legionhealth.com"
   },
   "lemonlime": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "LemonLime",
    "source": "yc",
    "status": "none",
@@ -4455,7 +4455,7 @@
    "website": "https://lingo.dev"
   },
   "liquid-compute": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Liquid Compute",
    "source": "yc",
    "status": "none",
@@ -4527,7 +4527,7 @@
    "website": "https://loops.so"
   },
   "luca-iq": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Luca IQ",
    "source": "yc",
    "status": "none",
@@ -4543,7 +4543,7 @@
    "website": "http://lugg.com"
   },
   "lumari": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Lumari",
    "source": "yc",
    "status": "none",
@@ -4727,7 +4727,7 @@
    "website": "http://maymobility.com"
   },
   "maywood": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Maywood",
    "source": "yc",
    "status": "none",
@@ -4849,7 +4849,7 @@
    "website": "https://methodfi.com"
   },
   "meticulate": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Meticulate",
    "source": "yc",
    "status": "none",
@@ -5559,7 +5559,7 @@
    "website": "https://www.openmart.com"
   },
   "openunit": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "OpenUnit",
    "source": "yc",
    "status": "none",
@@ -5917,7 +5917,7 @@
    "website": "https://piinpoint.com"
   },
   "pillar-2": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Pillar",
    "source": "yc",
    "status": "none",
@@ -6213,7 +6213,7 @@
    "website": "http://promise-pay.com"
   },
   "promptless": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Promptless",
    "source": "yc",
    "status": "none",
@@ -6373,7 +6373,7 @@
    "website": "https://www.quicknode.com"
   },
   "quill": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Quill",
    "source": "yc",
    "status": "none",
@@ -7163,7 +7163,7 @@
    "website": "https://business.shapescale.com"
   },
   "shasta-health": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Shasta Health",
    "source": "yc",
    "status": "none",
@@ -7181,7 +7181,7 @@
    "website": "https://shepherdinsurance.com"
   },
   "shiboleth": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Shiboleth",
    "source": "yc",
    "status": "none",
@@ -7233,7 +7233,7 @@
    "website": "https://sievedata.com/"
   },
   "sigmaos": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "SigmaOS",
    "source": "yc",
    "status": "none",
@@ -7293,7 +7293,7 @@
    "website": "https://sim.ai"
   },
   "simbie-ai": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Simbie AI",
    "source": "yc",
    "status": "none",
@@ -7415,7 +7415,7 @@
    "website": "https://www.snappr.com"
   },
   "socratix-ai": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Socratix AI",
    "source": "yc",
    "status": "none",
@@ -7685,7 +7685,7 @@
    "website": "https://business.stayflexi.com/"
   },
   "steinmetz": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Steinmetz",
    "source": "yc",
    "status": "none",
@@ -8119,7 +8119,7 @@
    "website": "https://www.terrakotta.ai/"
   },
   "tesora": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Tesora",
    "source": "yc",
    "status": "none",
@@ -8143,7 +8143,7 @@
    "website": "https://blaze.today"
   },
   "the-juggernaut": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "The Juggernaut",
    "source": "yc",
    "status": "none",
@@ -8479,7 +8479,7 @@
    "website": "https://www.twodots.com"
   },
   "type": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Type",
    "source": "yc",
    "status": "none",
@@ -8623,7 +8623,7 @@
    "website": "https://www.variance.com/"
   },
   "variant": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Variant",
    "source": "yc",
    "status": "none",
@@ -8705,7 +8705,7 @@
    "website": "https://www.ventura.ai"
   },
   "venu-ai": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Venu AI",
    "source": "yc",
    "status": "none",
@@ -8855,7 +8855,7 @@
    "website": "http://voltalabs.com"
   },
   "voltair": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Voltair",
    "source": "yc",
    "status": "none",
@@ -8863,7 +8863,7 @@
    "website": "https://voltairlabs.com/"
   },
   "voltic": {
-   "checked": "2026-09-25",
+   "checked": "2026-12-26",
    "name": "Voltic",
    "source": "yc",
    "status": "none",
@@ -9225,5 +9225,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-25"
+ "last_build": "2026-12-26"
 }
