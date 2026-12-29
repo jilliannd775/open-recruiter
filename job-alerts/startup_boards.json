@@ -2081,7 +2081,7 @@
    "website": "https://www.hellocozmo.ai/"
   },
   "craftwork": {
-   "checked": "2026-09-29",
+   "checked": "2026-12-29",
    "name": "Craftwork",
    "source": "yc",
    "status": "none",
@@ -2281,7 +2281,7 @@
    "website": "https://www.deepnight.com"
   },
   "deepreach-inc": {
-   "checked": "2026-09-26",
+   "checked": "2026-12-29",
    "name": "DeepReach Inc.",
    "source": "yc",
    "status": "none",
@@ -9225,5 +9225,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-28"
+ "last_build": "2026-12-29"
 }
