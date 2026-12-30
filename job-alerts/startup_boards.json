@@ -5603,7 +5603,7 @@
    "website": "https://orcaaerospace.com/"
   },
   "origin-bio": {
-   "checked": "2026-09-30",
+   "checked": "2026-12-30",
    "name": "Origin",
    "source": "yc",
    "status": "none",
@@ -7129,7 +7129,7 @@
    "website": "https://www.serifhealth.com"
   },
   "serve-ai": {
-   "checked": "2026-09-30",
+   "checked": "2026-12-30",
    "name": "Serve AI",
    "source": "yc",
    "status": "none",
@@ -9225,5 +9225,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-29"
+ "last_build": "2026-12-30"
 }
