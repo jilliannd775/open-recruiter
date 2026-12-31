@@ -1859,7 +1859,7 @@
    "website": "https://collectwise.com/"
   },
   "commodityai": {
-   "checked": "2026-10-31",
+   "checked": "2026-12-31",
    "name": "CommodityAI",
    "platform": "ashby",
    "slug": "commodityai",
@@ -3125,7 +3125,7 @@
    "website": "https://withgauge.com"
   },
   "gauss": {
-   "checked": "2026-10-01",
+   "checked": "2026-12-31",
    "name": "Gauss",
    "source": "yc",
    "status": "none",
@@ -5851,6 +5851,14 @@
    "status": "none",
    "team_size": 25,
    "website": "https://tryperdiem.com"
+  },
+  "peritai": {
+   "checked": "2026-12-31",
+   "name": "Perit.AI",
+   "source": "yc",
+   "status": "none",
+   "team_size": 47,
+   "website": "https://www.perit.ai/"
   },
   "permitflow": {
    "checked": "2026-11-25",
@@ -9225,5 +9233,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-30"
+ "last_build": "2026-12-31"
 }
