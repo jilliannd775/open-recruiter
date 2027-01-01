@@ -2623,7 +2623,7 @@
    "website": "https://www.epsilon3.io/"
   },
   "ergo": {
-   "checked": "2026-10-02",
+   "checked": "2027-01-01",
    "name": "Ergo",
    "source": "yc",
    "status": "none",
@@ -7204,6 +7204,14 @@
    "team_size": 9,
    "website": "https://shimmer.care"
   },
+  "shoptiques": {
+   "checked": "2027-01-01",
+   "name": "Shoptiques",
+   "source": "yc",
+   "status": "none",
+   "team_size": 51,
+   "website": "http://shoptiques.com"
+  },
   "short-story": {
    "checked": "2026-11-25",
    "name": "Short Story",
@@ -9233,5 +9241,5 @@
    "website": "http://www.zuddl.com"
   }
  },
- "last_build": "2026-12-31"
+ "last_build": "2027-01-01"
 }
